@@ -12,6 +12,11 @@
       ],
       "destination": "https://www.root-biz.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/service/hr",
+      "destination": "/service",
+      "permanent": false
     }
   ],
   "headers": [
@@ -39,15 +44,6 @@
         {
           "key": "Link",
           "value": "<https://www.root-biz.com/service/ad>; rel=\"canonical\""
-        }
-      ]
-    },
-    {
-      "source": "/service/hr",
-      "headers": [
-        {
-          "key": "Link",
-          "value": "<https://www.root-biz.com/service/hr>; rel=\"canonical\""
         }
       ]
     },
